@@ -45,8 +45,8 @@
 
 ## Circuit imprimé
 
-### Face avant : 
+### Face avant
 ![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/TopSide.png)
 
-### Face arrière :
+### Face arrière
 ![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/BottomSide.png)
