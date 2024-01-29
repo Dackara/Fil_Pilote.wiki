@@ -2,8 +2,10 @@
 ![alt text](https://github.com/Dackara/Fil_Pilote/raw/main/Image/Photo/IMG_3848.JPG)
 
 > [!IMPORTANT]
-> La Carte Fil pilote repose sur le fait d'utilisé un __Microcontrôleur__ déjà présent dans votre local/armoire/tableau électrique, où converge les fil pilotes de vos chauffages.
-> Dans le code proposé, j'utilise un [ESP32 S3](https://amzn.to/3RCapBQ) déjà présent sur notre [![Static Badge](https://img.shields.io/badge/PvBrain-v2.0-black?style=social&logo=quasar)](https://github.com/SeByDocKy/pvbrain2)
+> Le principe d'utilisation de la Carte Fil pilote, repose sur le fait d'utilisé un __Microcontrôleur__ déjà présent dans votre local/armoire/tableau électrique, en d'autres mots, là où converge tous les les fil pilotes de vos chauffages.
+> 
+> Dans le code proposé, j'utilise un [ESP32 S3](https://amzn.to/3RCapBQ) qui déjà présent dans mon local technique (sur la carte [![Static Badge](https://img.shields.io/badge/PvBrain-v2.0-black?style=social&logo=quasar)](https://github.com/SeByDocKy/pvbrain2) )
+> 
 > Je vous recommande donc l'utilisation d'un esp32. Toutefois, en adaptant le code, n'importe quel contrôleur compatible i2c peut être utilisé avec la carte.
 
 ## Matériel pour 1 carte
