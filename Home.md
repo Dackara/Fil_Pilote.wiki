@@ -10,7 +10,7 @@
 
 ## Matériel pour 1 carte
 - [x] `1` [SX1509](https://amzn.to/3RsjCN2)
-- [x] `8` [MOC3043M](https://amzn.to/3NEjiK0) (ou `2` par zone à contrôler)
+- [x] `8` [Optotriac MOC3043M](https://amzn.to/3NEjiK0) (ou `2` par zone à contrôler)
 - [x] `8` [Diode 1N4007](https://amzn.to/3RyhLXa) (ou `2` par zone à contrôler)
 - [x] `8` [Transistor 2N2222A](https://amzn.to/3v42aXx) (ou `1` par zone à contrôler)
 - [x] `8` [LED](https://amzn.to/3RyhLXa) 3mm (ou `2` par zone à contrôler)
@@ -47,8 +47,30 @@
 
 ## Circuit imprimé
 
-### Face avant
-![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/TopSide.png)
+| Face avant  | Face arrière |
+| ----------- | ------------ |
+| ![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/TopSide.png) | ![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/BottomSide.png) |
 
-### Face arrière
-![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/BottomSide.png)
+### Nomenclature
+| Identifiant du composant                                  |             Description |
+| -------------                                             | ---------               |
+| M1,M2,M3,M4,M5,M6,M7,M8                                   | Optotriac MOC3043M      |
+| R68,R69                                                   | Résistance 4,7KΩ        |
+| R4,R7,R10,R13,R16,R19,R22,R25                             | Résistance 10KΩ         |
+| R50,R51,R52,R53                                           | Résistance 10KΩ - 1W    |
+| R2,R3,R5,R6,R8,R9,R11,R12,R14,R15,R17,R18,R20,R21,R23,R24 | Résistance 470Ω         |
+| D1,D2,D3,D4,D5,D6,D7,D8                                   | Diodes 1N4007           |
+| LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8                   | LED                     |
+| T1,T2,T3,T4,T5,T6,T7,T8                                   | Transistor 2N2222A      |
+| __~__                                                     | Connecteur JST XH 2 pin |
+| FROM_ESP                                                  | Connecteur JST XH 4 pin |
+| IN_or_OUT, IN_or_OUT                                      | Connecteur JST XH 6 pin |
+| PH2_PH1, FP2_FP1, FP3_FP4                                 | Bornier 2 pôles         |
+| F1,F2                                                     | Porte Fusible           |
+| - - - - - - - - - - - - - - - - __Linky Option__ - - - - - - - - - - - - - - - - | - - - - __Linky Option__ - - - -|
+| U1                                                        | Optocoupleur LTV-814    |
+| R66                                                       | Résistance 1KΩ          |
+| R65,R67                                                   | Résistance 10KΩ         |
+| Q1                                                        | Transistor BS170        |
+| TIC                                                       | Bornier 2 pôles         |
+| TO_ESP                                                    | Connecteur JST XH 2 pin |
