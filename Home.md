@@ -48,8 +48,10 @@
 ## Circuit imprimé
 
 | Face avant  | Face arrière |
-| ----------- | ------------ |
+| :---------: | :----------: |
 | ![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/TopSide.png) | ![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/BottomSide.png) |
+| __Vue 3D__  | __Circuit__  |
+| ![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/3D_View.png) | ![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/Circuit.png) |
 
 ### Nomenclature
 | Identifiant du composant                                  |             Description |
