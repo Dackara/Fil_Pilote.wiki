@@ -43,7 +43,9 @@
 - [x] `1` Multimètre (pour vérifier les soudures)
 
 ## Schéma de principe
-![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/Schematic.png)
+| __Schematic Fil Pilote__  | __Schematic TIC__         |
+| :-----------------------: | :-----------------------: |
+| ![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/SchematicFP.png) | ![alt text](https://github.com/Dackara/Fil_Pilote/blob/main/Image/SchematicTIC.png) |
 
 ## Circuit imprimé
 
