@@ -34,9 +34,10 @@
 - [x] `1` [Bornier](https://amzn.to/41xVoWk) 2pin
 ### Optionnel pour fixation
 - [x] `1` [Vis nylon](https://amzn.to/3NFw8b3) M3
+- [x] `8` [Support DIP](https://s.click.aliexpress.com/e/_DEfeDXJ) 6Pin (ou `2` par zone à contrôler)
 
 ## Outillage
-- [x] `1` Fer à souder à pointe fine (si vous n'êtes pas équipé, je vous recommande l'excellent TS100)
+- [x] `1` Fer à souder à pointe fine (si vous n'êtes pas équipé, je vous recommande l'excellent [TS100](https://s.click.aliexpress.com/e/_DkrmtFR))
 - [x] `1` Bobine de fil d'étain (de préférence 0,5 mm)
 - [x] `1` Pince coupante
 - [x] `1` Troisième main (facultatif mais bien utile)
