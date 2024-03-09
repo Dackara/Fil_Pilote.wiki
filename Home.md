@@ -23,7 +23,7 @@
 - [x] `2` [Connecteur JST XH](https://amzn.to/3TBzzmA) 6pin
 - [x] `~` [Pin Header](https://amzn.to/3TwQVkJ) 2x9pin et 2x6pin
 - [x] `3` [Bornier](https://amzn.to/41xVoWk) 2pin
-- [x] `2` [Porte fusible](https://amzn.to/41xVoWk) (ou `1` si une seul phase en entée)
+- [x] `2` [Porte fusible](https://amzn.to/3O2c8Q7) (ou `1` si une seul phase en entée)
 - [x] `2` [Fusible verre](https://amzn.to/3TExkPw) (ou `1` si une seul phase en entée)
 ### Pour option Linky/Téléinfo
 - [x] `1` [Optocoupleurs LTV-814](https://amzn.to/3vg71oU)
